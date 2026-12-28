@@ -1,0 +1,9 @@
+d39131a02e299cd7613031da1f0543f14e2fc9a8855f5f6ff5231f22ace9b269  ./README.md
+06cfbad2c344993ee3f214c670d1fb76a0fee0134b9f87b4ab623fe196d8b249  ./mcp.json
+b6c62863931f14eb36bf714f838582aea44306c4b52645b4540d2fec931dca0b  ./plugin.json
+e63e6f671252f9eb8c56a30bd0fd0490b21d8bedd061b042efee1e2a090045e2  ./skills/decide-whether-to-retry-a-run/SKILL.md
+942c0ce4d4e63e94d0bdbeecfe9e9b5257f3d783af084f9b9d74560df5bd3584  ./skills/find-out-why-a-run-is-waiting/SKILL.md
+32ef4598400e5024a4602bb282ec9407673ca3625e5852e1ea8af069f64d84d3  ./skills/find-out-why-an-issue-is-not-being-picked/SKILL.md
+b3d7f854e8308b460a8300b0fb6ca03acb2c733edbb004d1ac5a28d986ac878a  ./skills/grant-and-revoke-access/SKILL.md
+5dbd605589ccd6a16ab4d7b2d23b7ad643c03b6579dde63c48d97555024145fc  ./skills/onboard-a-repository-and-confirm-it-is-working/SKILL.md
+7305082b3483977583130a7f1e97dce21c3dee7e0abc6051d2d50929e899b12a  ./skills/read-a-runs-status-and-timeline/SKILL.md
